@@ -6,14 +6,24 @@
     <script src="js/tema.js"></script>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="#101010" name="theme-color" />
     <meta
-        content="Comunícate con MV Arquitectura, Diseño y Construcción. Teléfonos, WhatsApp, ubicación en San Juan de Lurigancho y formulario de atención."
+        content="Comunícate con MV Arquitectura, Diseño y Construcción. Agenda tu visita técnica en Lima, envía tu consulta por correo o WhatsApp y ubica nuestra oficina."
         name="description" />
+    <meta content="website" property="og:type" />
+    <meta content="es_PE" property="og:locale" />
+    <meta content="Contacto y Visita Técnica - MV Arquitectura, Diseño y Construcción" property="og:title" />
+    <meta content="Agenda una visita técnica en horario hábil con recordatorio de calendario (.ics) o escríbenos directamente."
+        property="og:description" />
+    <meta content="img/img_09.jpeg" property="og:image" />
+    <meta content="summary_large_image" name="twitter:card" />
+    <link href="img/favicon.svg" rel="icon" type="image/svg+xml" />
     <title>Contacto - MV Arquitectura, Diseño y Construcción</title>
     <link href="css/styles.css" rel="stylesheet" />
 </head>
 
 <body>
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
     <div aria-hidden="true" class="pantalla-carga">
         <img alt="" src="img/mv_logo_completo_blanco.png" />
         <span class="circulo-carga"></span>
@@ -29,10 +39,11 @@
             <ul>
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
                 <li><a href="nosotros.html">Nosotros</a></li>
                 <li><a href="proceso.html">Proceso</a></li>
                 <li><a href="cotizacion.html">Cotización</a></li>
-                <li><a href="index.html#contacto">Contacto</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
             </ul>
         </nav>
         <div class="busqueda-sitio" role="search">
@@ -50,7 +61,7 @@
                 <option value="noche">☾ Noche</option>
             </select></div>
     </header>
-    <main>
+    <main id="contenido-principal">
         <section id="inicio">
             <div class="inicio-texto">
                 <p class="etiqueta">Estamos para escucharte</p>
@@ -60,17 +71,146 @@
                     y te asesoramos en cada etapa de tu construcción o remodelación.
                 </p>
                 <p><strong>Atención directa por teléfono, WhatsApp o correo electrónico.</strong></p>
-                <a class="boton" href="#formulario-contacto">Enviar un mensaje</a>
+                <div class="acciones-hero">
+                    <a class="boton" href="#agendar-visita">Agendar visita técnica</a>
+                    <a class="boton boton-contorno" href="#formulario-contacto">Enviar consulta</a>
+                </div>
             </div>
             <div class="galeria-css galeria-inicio">
                 <img alt="Vivienda moderna diseñada por MV" src="img/img_09.jpeg" />
-                <img alt="Diseño de interiores moderno" src="img/interiores_ambientes_comodos_y_funcionales.jpg" />
+                <img alt="Diseño de interiores moderno" decoding="async" loading="lazy"
+                    src="img/interiores_ambientes_comodos_y_funcionales.jpg" />
             </div>
         </section>
+
+        <section aria-labelledby="titulo-agendador" class="seccion-agendador" id="agendar-visita">
+            <p class="etiqueta">Evaluación presencial en Lima</p>
+            <h2 class="titulo-seccion-grande" id="titulo-agendador">Agenda tu Visita Técnica</h2>
+            <p class="subtitulo-seccion">Selecciona una fecha hábil (Lunes a Viernes, de 8:00 a.m. a 6:00 p.m.), elige
+                tu franja horaria y envía la solicitud por WhatsApp o guarda el recordatorio en tu calendario.</p>
+
+            <div class="agendador-grid">
+                <form class="agendador-form" id="form-visita">
+                    <div class="campo-grupo">
+                        <label>Próximos días hábiles disponibles:</label>
+                        <div aria-label="Fechas rápidas sugeridas" class="fechas-rapidas" id="fechas-rapidas"
+                            role="group"></div>
+                    </div>
+                    <div class="fila-doble">
+                        <div class="campo-grupo">
+                            <label for="visita-fecha">O elige otra fecha (Lun–Vie) *</label>
+                            <input id="visita-fecha" name="fecha" required="" type="date" />
+                        </div>
+                        <div class="campo-grupo">
+                            <label for="visita-tipo">Tipo de proyecto *</label>
+                            <select id="visita-tipo" name="tipo">
+                                <option value="Remodelación de vivienda / departamento">Remodelación de vivienda /
+                                    departamento</option>
+                                <option value="Pintura, humedad o acabados">Pintura, humedad o acabados</option>
+                                <option value="Carpintería y mobiliario a medida">Carpintería y mobiliario a medida
+                                </option>
+                                <option value="Adecuación de local comercial / oficina">Adecuación de local comercial /
+                                    oficina</option>
+                                <option value="Construcción desde cero / ampliación">Construcción desde cero / ampliación
+                                </option>
+                            </select>
+                        </div>
+                    </div>
+                    <p aria-live="polite" class="cita-aviso" hidden="" id="visita-aviso-fecha"></p>
+
+                    <div class="campo-grupo">
+                        <label>Franja horaria preferida *</label>
+                        <div aria-label="Elegir horario de visita" class="selector-horarios" role="group">
+                            <button aria-pressed="false" class="chip-horario" data-horario="08:30" type="button">08:30
+                                a.m.</button>
+                            <button aria-pressed="true" class="chip-horario" data-horario="10:00" type="button">10:00
+                                a.m.</button>
+                            <button aria-pressed="false" class="chip-horario" data-horario="11:30" type="button">11:30
+                                a.m.</button>
+                            <button aria-pressed="false" class="chip-horario" data-horario="14:30" type="button">02:30
+                                p.m.</button>
+                            <button aria-pressed="false" class="chip-horario" data-horario="16:00" type="button">04:00
+                                p.m.</button>
+                            <button aria-pressed="false" class="chip-horario" data-horario="17:00" type="button">05:00
+                                p.m.</button>
+                        </div>
+                    </div>
+
+                    <div class="fila-doble">
+                        <div class="campo-grupo">
+                            <label for="visita-nombre">Nombre completo *</label>
+                            <input autocomplete="name" id="visita-nombre" maxlength="120" minlength="3"
+                                placeholder="Ej. Luis Ramírez" required="" type="text" />
+                        </div>
+                        <div class="campo-grupo">
+                            <label for="visita-telefono">Celular / WhatsApp *</label>
+                            <input autocomplete="tel-national" data-telefono-numerico="" id="visita-telefono"
+                                inputmode="numeric" maxlength="9" minlength="9" pattern="9[0-9]{8}"
+                                placeholder="Ej. 987654321" required=""
+                                title="Ingresa un celular de 9 dígitos que empiece con 9" type="tel" />
+                        </div>
+                    </div>
+
+                    <div class="fila-doble">
+                        <div class="campo-grupo">
+                            <label for="visita-distrito">Distrito en Lima *</label>
+                            <input id="visita-distrito" list="distritos-lima" maxlength="80" minlength="3"
+                                placeholder="Ej. San Juan de Lurigancho, Surco..." required="" type="text" />
+                            <datalist id="distritos-lima">
+                                <option value="San Juan de Lurigancho"></option>
+                                <option value="Santiago de Surco"></option>
+                                <option value="San Borja"></option>
+                                <option value="Miraflores"></option>
+                                <option value="San Isidro"></option>
+                                <option value="La Molina"></option>
+                                <option value="Jesús María"></option>
+                                <option value="Magdalena del Mar"></option>
+                                <option value="San Miguel"></option>
+                                <option value="Lince"></option>
+                                <option value="Pueblo Libre"></option>
+                                <option value="Los Olivos"></option>
+                                <option value="Ate"></option>
+                                <option value="Chorrillos"></option>
+                                <option value="Barranco"></option>
+                            </datalist>
+                        </div>
+                        <div class="campo-grupo">
+                            <label for="visita-direccion">Dirección o referencia *</label>
+                            <input id="visita-direccion" maxlength="180" minlength="5"
+                                placeholder="Ej. Av. Próceres 450, altura cuadra 4" required="" type="text" />
+                        </div>
+                    </div>
+
+                    <div class="acciones-cotizacion-fila">
+                        <button class="boton" style="cursor: pointer;" type="submit">Confirmar visita por
+                            WhatsApp</button>
+                        <button class="boton boton-suave" id="visita-descargar-ics" style="cursor: pointer;"
+                            type="button">Descargar recordatorio (.ics)</button>
+                    </div>
+                    <p aria-live="polite" class="cita-exito" hidden="" id="visita-exito"></p>
+                </form>
+
+                <aside class="resumen-cita">
+                    <p class="etiqueta" style="color: #91a1fa;">Resumen de tu cita</p>
+                    <h3>Visita Técnica de Evaluación</h3>
+                    <div class="resumen-cita-datos">
+                        <p><strong>Fecha:</strong> <span id="resumen-cita-fecha">Por seleccionar</span></p>
+                        <p><strong>Horario:</strong> <span id="resumen-cita-hora">10:00 hrs</span></p>
+                        <p><strong>Ubicación:</strong> <span id="resumen-cita-lugar">Por indicar</span></p>
+                        <p><strong>Proyecto:</strong> <span id="resumen-cita-tipo">Remodelación de vivienda /
+                                departamento</span></p>
+                    </div>
+                    <p style="font-size: 0.84rem; color: #d5ddf0;">Durante la visita tomamos medidas reales, evaluamos
+                        instalaciones y resolvemos tus consultas técnicas para prepararte un presupuesto detallado por
+                        partidas.</p>
+                </aside>
+            </div>
+        </section>
+
         <section class="seccion-formulario" id="formulario-contacto">
             <p class="etiqueta">Escríbenos</p>
-            <h2 style="font-size: 2.1rem; margin-bottom: 10px;">Envíanos tu consulta</h2>
-            <p style="color: #555555;">Completa la consulta y elige enviarla mediante tu aplicación de correo o
+            <h2 class="titulo-seccion-grande">Envíanos tu consulta</h2>
+            <p class="subtitulo-seccion">Completa la consulta y elige enviarla mediante tu aplicación de correo o
                 WhatsApp.</p>
             <div class="reclamo-contacto">
                 <div><strong>¿Necesitas preparar un reclamo o queja?</strong>
@@ -117,10 +257,10 @@
                             placeholder="Escribe aquí tu consulta o indica el horario en que prefieres que te llamemos..."
                             required="" rows="5"></textarea>
                     </div>
-                    <div>
+                    <div class="acciones-cotizacion-fila">
                         <button class="boton" style="cursor: pointer;" type="submit">Enviar por correo</button>
-                        <button class="boton boton-secundario" id="contacto-enviar-whatsapp"
-                            style="cursor: pointer; margin-top: 8px;" type="button">Enviar por WhatsApp</button>
+                        <button class="boton boton-suave" id="contacto-enviar-whatsapp" style="cursor: pointer;"
+                            type="button">Enviar por WhatsApp</button>
                     </div>
                 </form>
                 <aside class="panel-ayuda-cotizacion">
@@ -167,13 +307,15 @@
     <footer>
         <div class="pie-contenido">
             <a aria-label="Volver al inicio" class="pie-logo" href="index.html">
-                <img alt="MV Arquitectura, Diseño y Construcción" src="img/mv_logo_completo_blanco.png" />
+                <img alt="MV Arquitectura, Diseño y Construcción" decoding="async" loading="lazy"
+                    src="img/mv_logo_completo_blanco.png" />
             </a>
             <div class="pie-enlaces">
                 <h2>Arquitectura · Diseño · Construcción</h2>
                 <nav aria-label="Navegación del pie de página">
                     <a href="index.html">Inicio</a>
                     <a href="servicios.html">Servicios</a>
+                    <a href="proyectos.html">Proyectos</a>
                     <a href="nosotros.html">Nosotros</a>
                     <a href="proceso.html">Proceso</a>
                     <a href="cotizacion.html">Cotización</a>

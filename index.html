@@ -6,13 +6,23 @@
     <script src="js/tema.js"></script>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <meta content="Servicios de arquitectura, construcción y remodelación de espacios residenciales y comerciales."
+    <meta content="#101010" name="theme-color" />
+    <meta content="Servicios de arquitectura, construcción y remodelación de espacios residenciales y comerciales en Lima con dirección técnica y garantía."
         name="description" />
+    <meta content="website" property="og:type" />
+    <meta content="es_PE" property="og:locale" />
+    <meta content="MV - Arquitectura, Diseño y Construcción" property="og:title" />
+    <meta content="Transformamos tus espacios con calidad, dirección técnica y garantía en Lima. Cotiza online o agenda tu visita técnica."
+        property="og:description" />
+    <meta content="img/img_12.jpeg" property="og:image" />
+    <meta content="summary_large_image" name="twitter:card" />
+    <link href="img/favicon.svg" rel="icon" type="image/svg+xml" />
     <title>MV - Arquitectura, Diseño y Construcción</title>
     <link href="css/styles.css" rel="stylesheet" />
 </head>
 
 <body>
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
     <div aria-hidden="true" class="pantalla-carga">
         <img alt="" src="img/mv_logo_completo_blanco.png" />
         <span class="circulo-carga"></span>
@@ -28,10 +38,11 @@
             <ul>
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
                 <li><a href="nosotros.html">Nosotros</a></li>
                 <li><a href="proceso.html">Proceso</a></li>
                 <li><a href="cotizacion.html">Cotización</a></li>
-                <li><a href="index.html#contacto">Contacto</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
             </ul>
         </nav>
         <div class="busqueda-sitio" role="search">
@@ -49,7 +60,7 @@
                 <option value="noche">☾ Noche</option>
             </select></div>
     </header>
-    <main>
+    <main id="contenido-principal">
         <section id="inicio">
             <div class="inicio-texto">
                 <p class="etiqueta">Arquitectura, diseño y construcción</p>
@@ -60,13 +71,40 @@
                     arquitectura y la construcción.
                 </p>
                 <p><strong>¿Tienes un proyecto en mente?</strong></p>
-                <a class="boton" href="cotizacion.html">Solicita tu presupuesto sin compromiso</a>
+                <div class="acciones-hero">
+                    <a class="boton" href="cotizacion.html">Solicita tu presupuesto</a>
+                    <a class="boton boton-contorno" href="#asistente-proyecto">¿Qué necesito?</a>
+                </div>
             </div>
             <div class="galeria-css galeria-inicio">
                 <img alt="Vivienda moderna diseñada y construida por MV" src="img/img_12.jpeg" />
-                <img alt="Fachada residencial moderna" src="img/img_09.jpeg" />
+                <img alt="Fachada residencial moderna" decoding="async" loading="lazy" src="img/img_09.jpeg" />
             </div>
         </section>
+
+        <section aria-label="Indicadores de respaldo" class="franja-indicadores">
+            <div class="indicador-item">
+                <span class="indicador-valor">9</span>
+                <strong>Especialidades integradas</strong>
+                <span>Desde obra gruesa hasta acabados finos y mobiliario a medida.</span>
+            </div>
+            <div class="indicador-item">
+                <span class="indicador-valor">100%</span>
+                <strong>Dirección técnica en obra</strong>
+                <span>Supervisión profesional y control de materiales en cada fase.</span>
+            </div>
+            <div class="indicador-item">
+                <span class="indicador-valor">S/ 0</span>
+                <strong>Evaluación transparente</strong>
+                <span>Presupuesto desglosado por partidas sin costos ocultos.</span>
+            </div>
+            <div class="indicador-item">
+                <span class="indicador-valor">Lima</span>
+                <strong>Cobertura metropolitana</strong>
+                <span>Atención residencial y comercial con respaldo post-entrega.</span>
+            </div>
+        </section>
+
         <section id="servicios">
             <p class="etiqueta">Lo que hacemos</p>
             <h2>Nuestros Servicios</h2>
@@ -85,39 +123,45 @@
                 <label class="particula particula-6" for="burbuja-6"></label>
             </div>
             <div class="contenedor-tarjetas">
-                <article class="tarjeta">
+                <article class="tarjeta" data-servicio="Albañilería y Obra Civil">
                     <div class="galeria-css galeria-tarjeta">
-                        <img alt="Trabajo de albañilería y obra civil" src="img/servicio_albanileria.jpg" />
-                        <img alt="Levantamiento de muros y obra gruesa"
+                        <img alt="Trabajo de albañilería y obra civil" decoding="async" loading="lazy"
+                            src="img/servicio_albanileria.jpg" />
+                        <img alt="Levantamiento de muros y obra gruesa" decoding="async" loading="lazy"
                             src="img/albanileria_levantamiento_de_muros.jpg" />
                     </div>
                     <h3>Albañilería y Obra Civil</h3>
                     <p>Construcción desde cero, demoliciones, levantamiento de muros, tarrajeo, nivelación de pisos y
                         colocación de cerámicos y porcelanatos.</p>
                 </article>
-                <article class="tarjeta">
+                <article class="tarjeta" data-servicio="Pintura y Acabados">
                     <div class="galeria-css galeria-tarjeta">
-                        <img alt="Trabajo de pintura y acabados" src="img/servicio_pintura.jpg" />
-                        <img alt="Acabados decorativos en paredes" src="img/pintura_acabados_decorativos.jpg" />
+                        <img alt="Trabajo de pintura y acabados" decoding="async" loading="lazy"
+                            src="img/servicio_pintura.jpg" />
+                        <img alt="Acabados decorativos en paredes" decoding="async" loading="lazy"
+                            src="img/pintura_acabados_decorativos.jpg" />
                     </div>
                     <h3>Pintura y Acabados</h3>
                     <p>Pintura interior y exterior, empastado, impermeabilización de techos y fachadas, microcemento y
                         acabados decorativos.</p>
                 </article>
-                <article class="tarjeta">
+                <article class="tarjeta" data-servicio="Carpintería">
                     <div class="galeria-css galeria-tarjeta">
-                        <img alt="Trabajo de carpintería en madera y melamina" src="img/servicio_carpinteria.jpg" />
-                        <img alt="Diseño y fabricación de muebles de cocina"
+                        <img alt="Trabajo de carpintería en madera y melamina" decoding="async" loading="lazy"
+                            src="img/servicio_carpinteria.jpg" />
+                        <img alt="Diseño y fabricación de muebles de cocina" decoding="async" loading="lazy"
                             src="img/carpinteria_muebles_de_cocina.jpg" />
                     </div>
                     <h3>Carpintería</h3>
                     <p>Diseño y fabricación de muebles de cocina, clósets, puertas, zócalos y pisos de madera o
                         laminados.</p>
                 </article>
-                <article class="tarjeta">
+                <article class="tarjeta" data-servicio="Electricidad e Iluminación">
                     <div class="galeria-css galeria-tarjeta">
-                        <img alt="Instalación eléctrica e iluminación" src="img/servicio_electricidad.jpg" />
-                        <img alt="Instalación de luminarias LED" src="img/electricidad_luminarias_led.jpg" />
+                        <img alt="Instalación eléctrica e iluminación" decoding="async" loading="lazy"
+                            src="img/servicio_electricidad.jpg" />
+                        <img alt="Instalación de luminarias LED" decoding="async" loading="lazy"
+                            src="img/electricidad_luminarias_led.jpg" />
                     </div>
                     <h3>Electricidad e Iluminación</h3>
                     <p>Instalaciones eléctricas, cambio de cableado, tableros generales, luminarias LED y sistemas de
@@ -127,10 +171,36 @@
             <p class="mas-servicios">
                 <strong>También disponibles:</strong> vidriería, diseño de interiores, mobiliario personalizado, obras
                 menores y mantenimiento.
-                <a href="servicios.html" style="color: #2f47c5; font-weight: bold; margin-left: 6px;">Conocer los 9
-                    servicios →</a>
+                <a class="enlace-destacado" href="servicios.html">Conocer los 9 servicios →</a>
             </p>
         </section>
+
+        <section aria-labelledby="titulo-asistente" class="seccion-asistente" id="asistente-proyecto">
+            <div class="cabecera-centrada">
+                <p class="etiqueta">Asistente interactivo</p>
+                <h2 id="titulo-asistente">¿No sabes por dónde empezar? Te guiamos en 4 pasos</h2>
+                <p>Responde brevemente sobre tu espacio y recibe una combinación recomendada de servicios, rango de
+                    inversión referencial y acceso directo al cotizador prellenado.</p>
+            </div>
+            <div class="asistente-mv" id="asistente-mv">
+                <div class="asistente-progreso">
+                    <div class="asistente-progreso-info">
+                        <span id="asistente-paso-texto">Paso 1 de 4</span>
+                        <span id="asistente-porcentaje">25%</span>
+                    </div>
+                    <div aria-hidden="true" class="asistente-barra">
+                        <div class="asistente-barra-relleno" id="asistente-barra-relleno"></div>
+                    </div>
+                </div>
+                <div aria-live="polite" id="asistente-cuerpo"></div>
+                <div class="asistente-controles" id="asistente-controles">
+                    <button class="boton boton-suave" hidden="" id="asistente-atras" type="button">← Anterior</button>
+                    <button class="boton" disabled="" id="asistente-siguiente" style="margin-left: auto; cursor: pointer;"
+                        type="button">Siguiente →</button>
+                </div>
+            </div>
+        </section>
+
         <section id="beneficios">
             <div class="beneficios-texto">
                 <p class="etiqueta">Nuestra forma de trabajar</p>
@@ -147,13 +217,16 @@
                 </div>
             </div>
             <div class="galeria-css galeria-beneficios">
-                <img alt="Obra en proceso de construcción" src="img/albanileria_construccion_desde_cero.jpg" />
-                <img alt="Personal técnico en obra" src="img/servicio_albanileria.jpg" />
+                <img alt="Obra en proceso de construcción" decoding="async" loading="lazy"
+                    src="img/albanileria_construccion_desde_cero.jpg" />
+                <img alt="Personal técnico en obra" decoding="async" loading="lazy" src="img/servicio_albanileria.jpg" />
             </div>
         </section>
+
         <section id="proceso">
             <div class="proceso-logo">
-                <img alt="MV Arquitectura, Diseño y Construcción" src="img/mv_logo_completo_blanco.png" />
+                <img alt="MV Arquitectura, Diseño y Construcción" decoding="async" loading="lazy"
+                    src="img/mv_logo_completo_blanco.png" />
             </div>
             <div class="proceso-texto">
                 <p class="etiqueta">Un proceso claro</p>
@@ -166,57 +239,190 @@
                     <li><strong>Ejecución:</strong> Iniciamos las obras con supervisión y control de materiales.</li>
                     <li><strong>Entrega y conformidad:</strong> Revisamos el trabajo junto al cliente.</li>
                 </ol>
-                <div style="margin-top: 22px;">
-                    <a class="boton" href="proceso.html">Ver metodología completa</a>
+                <div style="margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px;">
+                    <a class="boton" href="proceso.html">Ver metodología y simulador de plazos</a>
                 </div>
             </div>
         </section>
+
         <section id="cotizacion">
             <div class="galeria-css galeria-cotizacion">
-                <img alt="Proyecto residencial de arquitectura" src="img/img_07.jpeg" />
-                <img alt="Diseño arquitectónico exterior" src="img/img_12.jpeg" />
+                <img alt="Proyecto residencial de arquitectura" decoding="async" loading="lazy" src="img/img_07.jpeg" />
+                <img alt="Diseño arquitectónico exterior" decoding="async" loading="lazy" src="img/img_12.jpeg" />
             </div>
             <div class="cotizacion-texto">
                 <p class="etiqueta">Cuéntanos tu idea</p>
                 <h2>¿Deseas solicitar una cotización gratuita?</h2>
-                <a class="boton boton-verde" href="cotizacion.html">Ingresa aquí</a>
+                <a class="boton boton-verde" href="cotizacion.html">Ir al cotizador y proforma PDF</a>
             </div>
         </section>
+
         <section id="proyectos">
             <div class="proyectos-titulo">
                 <p class="etiqueta">Nuestros proyectos</p>
                 <h2>Ideas que se vuelven hogares</h2>
-                <div style="margin-top: 16px;">
-                    <button class="boton" data-portafolio=""
-                        style="padding: 8px 16px; font-size: 0.82rem; cursor: pointer;" type="button">Ver
-                        portafolio</button>
+                <div style="margin-top: 16px; display: grid; gap: 8px;">
+                    <a class="boton" href="proyectos.html" style="padding: 8px 16px; font-size: 0.82rem;">Ver portafolio
+                        completo →</a>
+                    <button class="boton boton-suave" data-portafolio=""
+                        style="padding: 8px 16px; font-size: 0.8rem; cursor: pointer;" type="button">Vista rápida</button>
                 </div>
             </div>
             <div class="lista-proyectos">
-                <figure>
+                <figure data-servicio="Albañilería y Obra Civil">
                     <div class="galeria-css galeria-proyecto">
-                        <img alt="Proyecto de vivienda residencial moderna" src="img/img_09.jpeg" />
-                        <img alt="Fachada residencial terminada" src="img/img_10.jpeg" />
+                        <img alt="Proyecto de vivienda residencial moderna" decoding="async" loading="lazy"
+                            src="img/img_09.jpeg" />
+                        <img alt="Fachada residencial terminada" decoding="async" loading="lazy"
+                            src="img/img_10.jpeg" />
                     </div>
                     <figcaption>Vivienda residencial</figcaption>
                 </figure>
-                <figure>
+                <figure data-servicio="Diseño de Interiores">
                     <div class="galeria-css galeria-proyecto">
-                        <img alt="Proyecto de diseño de interiores funcional"
+                        <img alt="Proyecto de diseño de interiores funcional" decoding="async" loading="lazy"
                             src="img/interiores_ambientes_comodos_y_funcionales.jpg" />
-                        <img alt="Sala moderna y cómoda" src="img/img_02.jpeg" />
+                        <img alt="Sala moderna y cómoda" decoding="async" loading="lazy" src="img/img_02.jpeg" />
                     </div>
                     <figcaption>Diseño de interiores</figcaption>
                 </figure>
-                <figure>
+                <figure data-servicio="Pintura y Acabados">
                     <div class="galeria-css galeria-proyecto">
-                        <img alt="Acabados decorativos y pintura" src="img/pintura_acabados_decorativos.jpg" />
-                        <img alt="Muebles de cocina y acabados finos" src="img/carpinteria_muebles_de_cocina.jpg" />
+                        <img alt="Acabados decorativos y pintura" decoding="async" loading="lazy"
+                            src="img/pintura_acabados_decorativos.jpg" />
+                        <img alt="Muebles de cocina y acabados finos" decoding="async" loading="lazy"
+                            src="img/carpinteria_muebles_de_cocina.jpg" />
                     </div>
                     <figcaption>Obras y acabados</figcaption>
                 </figure>
             </div>
         </section>
+
+        <section aria-labelledby="titulo-testimonios" class="seccion-testimonios" id="testimonios">
+            <div class="cabecera-centrada">
+                <p class="etiqueta">Experiencias reales</p>
+                <h2 id="titulo-testimonios">Lo que valoran nuestros clientes</h2>
+                <p>Comentarios de propietarios y empresas que confiaron sus remodelaciones y acabados a MV
+                    Arquitectura.</p>
+            </div>
+            <div class="grid-testimonios">
+                <article class="tarjeta-testimonio">
+                    <div aria-label="Calificación 5 de 5 estrellas" class="testimonio-estrellas">★★★★★</div>
+                    <blockquote>«Remodelamos cocina y sala-comedor respetando el presupuesto acordado desde la primera
+                        visita. Destaco la limpieza diaria y la coordinación entre albañiles, carpinteros y
+                        electricistas.»</blockquote>
+                    <div class="testimonio-autor">
+                        <strong>Familia Paredes Quispe</strong>
+                        <span>Remodelación integral · Santiago de Surco</span>
+                    </div>
+                </article>
+                <article class="tarjeta-testimonio">
+                    <div aria-label="Calificación 5 de 5 estrellas" class="testimonio-estrellas">★★★★★</div>
+                    <blockquote>«Nos ayudaron con el tratamiento de humedad, empastado y pintura decorativa de todo el
+                        departamento. Cumplieron exactamente el cronograma de 2 semanas y dejaron cada detalle
+                        impecable.»</blockquote>
+                    <div class="testimonio-autor">
+                        <strong>Ing. Ricardo Salcedo</strong>
+                        <span>Pintura y acabados · San Borja</span>
+                    </div>
+                </article>
+                <article class="tarjeta-testimonio">
+                    <div aria-label="Calificación 5 de 5 estrellas" class="testimonio-estrellas">★★★★★</div>
+                    <blockquote>«Adecuaron nuestro consultorio con tabiquería, iluminación LED, mobiliario a medida y
+                        mamparas de vidrio templado. El seguimiento técnico nos dio total tranquilidad.»</blockquote>
+                    <div class="testimonio-autor">
+                        <strong>Dra. Vanessa Mendoza</strong>
+                        <span>Local comercial y carpintería · San Juan de Lurigancho</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section aria-labelledby="titulo-faq" class="seccion-faq" id="preguntas-frecuentes">
+            <div class="cabecera-centrada">
+                <p class="etiqueta">Resolvemos tus dudas</p>
+                <h2 id="titulo-faq">Preguntas Frecuentes</h2>
+                <p>Busca o filtra las consultas más comunes sobre cotizaciones, ejecución de obra, pagos y garantía.</p>
+            </div>
+            <div class="faq-controles">
+                <div class="faq-buscador">
+                    <label class="sr-only" for="faq-buscar">Buscar en preguntas frecuentes</label>
+                    <input autocomplete="off" id="faq-buscar" placeholder="Ej. garantía, visita, materiales, pago, Lima..."
+                        type="search" />
+                    <span aria-hidden="true">⌕</span>
+                </div>
+                <div aria-label="Filtrar preguntas por tema" class="faq-filtros" role="group">
+                    <button aria-pressed="true" class="filtro-servicio activo" data-faq-cat="todas"
+                        type="button">Todas</button>
+                    <button aria-pressed="false" class="filtro-servicio" data-faq-cat="cotizacion"
+                        type="button">Cotización y visita</button>
+                    <button aria-pressed="false" class="filtro-servicio" data-faq-cat="obra" type="button">Obra y
+                        plazos</button>
+                    <button aria-pressed="false" class="filtro-servicio" data-faq-cat="pagos" type="button">Garantía y
+                        pagos</button>
+                </div>
+            </div>
+            <div class="faq-lista" id="faq-lista">
+                <details class="faq-item" data-categoria="cotizacion">
+                    <summary>¿La visita técnica y cotización tienen costo?</summary>
+                    <div class="faq-respuesta">Realizamos una primera evaluación y presupuesto referencial sin
+                        compromiso. Puedes enviarnos medidas y fotos por WhatsApp o agendar una visita técnica presencial
+                        desde nuestra sección de Contacto para elaborar el presupuesto detallado por partidas.</div>
+                </details>
+                <details class="faq-item" data-categoria="cotizacion">
+                    <summary>¿Trabajan solo mano de obra o también a todo costo (con materiales)?</summary>
+                    <div class="faq-respuesta">Ofrecemos ambas modalidades: <strong>mano de obra especializada</strong>
+                        (con lista técnica de compras asesorada por nuestro equipo) o <strong>llave en mano / todo
+                            costo</strong>, donde suministramos materiales certificados según el nivel de acabado elegido
+                        (Estándar, Intermedio o Premium).</div>
+                </details>
+                <details class="faq-item" data-categoria="obra">
+                    <summary>¿Qué distritos de Lima cubren para obras y remodelaciones?</summary>
+                    <div class="faq-respuesta">Atendemos proyectos en todo Lima Metropolitana —incluyendo San Juan de
+                        Lurigancho, Surco, San Borja, Miraflores, San Isidro, La Molina, Jesús María, Magdalena, San
+                        Miguel, Los Olivos y distritos aledaños— previa coordinación técnica.</div>
+                </details>
+                <details class="faq-item" data-categoria="obra">
+                    <summary>¿Cómo manejan los trabajos en departamentos con reglamento de edificio?</summary>
+                    <div class="faq-respuesta">Nos ajustamos estrictamente a los horarios permitidos por la
+                        administración del condominio, protegemos ascensores y áreas comunes, gestionamos el retiro
+                        ordenado de desmonte y presentamos la relación de personal técnico acreditado cuando el edificio
+                        lo solicita.</div>
+                </details>
+                <details class="faq-item" data-categoria="obra">
+                    <summary>¿Cuánto tiempo toma una remodelación promedio?</summary>
+                    <div class="faq-respuesta">Depende del metrado y especialidades involucradas: pintar y renovar un
+                        ambiente toma entre 4 y 7 días hábiles; remodelar un baño o cocina completa entre 2 y 3 semanas;
+                        y una remodelación integral de departamento entre 4 y 8 semanas. Puedes estimarlo al instante en
+                        nuestro cotizador o simulador de plazos.</div>
+                </details>
+                <details class="faq-item" data-categoria="pagos">
+                    <summary>¿Cuál es la forma de pago durante la obra?</summary>
+                    <div class="faq-respuesta">Trabajamos con contrato formal y cronograma de pagos por avances
+                        verificados (valorizaciones): un adelanto inicial al firmar el contrato para movilización e
+                        inicio, pagos parciales contra hitos terminados y un saldo final contra la firma del acta de
+                        conformidad.</div>
+                </details>
+                <details class="faq-item" data-categoria="pagos">
+                    <summary>¿Qué cubre la garantía post-entrega de MV Arquitectura?</summary>
+                    <div class="faq-respuesta">Todos nuestros trabajos ejecutados cuentan con respaldo post-entrega ante
+                        observaciones de instalación, acabados, instalaciones eléctricas o ajustes de carpintería
+                        derivados de la ejecución. Los alcances específicos quedan detallados por escrito en el acta de
+                        entrega.</div>
+                </details>
+                <details class="faq-item" data-categoria="cotizacion">
+                    <summary>¿Puedo ejecutar mi remodelación en etapas si tengo un presupuesto acotado?</summary>
+                    <div class="faq-respuesta">Sí. En nuestra página de Cotización incluimos un planificador por
+                        prioridades que divide las partidas en Etapa 1 y Etapa 2 respetando el orden técnico (por ejemplo,
+                        instalaciones y nivelación antes de pisos y acabados), para que avances de forma ordenada sin
+                        retrabajos.</div>
+                </details>
+            </div>
+            <p class="faq-vacio" hidden="" id="faq-vacio">No encontramos preguntas con ese término. Escríbenos
+                directamente por WhatsApp o desde la página de <a class="enlace-destacado"
+                    href="contacto.html">Contacto</a>.</p>
+        </section>
+
         <section id="contacto">
             <div class="contacto-datos">
                 <p class="etiqueta">Estamos para ayudarte</p>
@@ -231,8 +437,9 @@
                     <p><span>⌖</span><strong>Dirección:</strong> Los Auditores 190, San Juan de Lurigancho, Lima, Perú
                     </p>
                 </address>
-                <div style="margin-top: 18px;">
-                    <a class="boton" href="cotizacion.html">Solicitar presupuesto</a>
+                <div style="margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px;">
+                    <a class="boton" href="contacto.html#agendar-visita">Agendar visita técnica</a>
+                    <a class="boton boton-suave" href="cotizacion.html">Solicitar presupuesto</a>
                 </div>
             </div>
             <div class="mapa">
@@ -248,17 +455,19 @@
     <footer>
         <div class="pie-contenido">
             <a aria-label="Volver al inicio" class="pie-logo" href="index.html">
-                <img alt="MV Arquitectura, Diseño y Construcción" src="img/mv_logo_completo_blanco.png" />
+                <img alt="MV Arquitectura, Diseño y Construcción" decoding="async" loading="lazy"
+                    src="img/mv_logo_completo_blanco.png" />
             </a>
             <div class="pie-enlaces">
                 <h2>Arquitectura · Diseño · Construcción</h2>
                 <nav aria-label="Navegación del pie de página">
                     <a href="index.html">Inicio</a>
                     <a href="servicios.html">Servicios</a>
+                    <a href="proyectos.html">Proyectos</a>
                     <a href="nosotros.html">Nosotros</a>
                     <a href="proceso.html">Proceso</a>
                     <a href="cotizacion.html">Cotización</a>
-                    <a href="index.html#contacto">Contacto</a>
+                    <a href="contacto.html">Contacto</a>
                 </nav>
                 <a class="pie-libro-enlace" href="reclamaciones.html"><svg class="pie-libro-icono" viewBox="0 0 24 24"
                         aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8"

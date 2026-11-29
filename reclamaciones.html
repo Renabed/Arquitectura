@@ -5,13 +5,22 @@
   <script src="js/tema.js"></script>
   <meta charset="utf-8" />
   <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta content="#101010" name="theme-color" />
   <meta name="description"
     content="Libro de Reclamaciones de MV Arquitectura, Diseño y Construcción. Completa, revisa y envía una hoja por correo electrónico." />
+  <meta content="website" property="og:type" />
+  <meta content="es_PE" property="og:locale" />
+  <meta content="Libro de Reclamaciones | MV Arquitectura, Diseño y Construcción" property="og:title" />
+  <meta content="Registra tu reclamo o queja en una hoja imprimible y lista para enviar al área de atención."
+    property="og:description" />
+  <meta content="img/mv_logo_completo_blanco.png" property="og:image" />
+  <link href="img/favicon.svg" rel="icon" type="image/svg+xml" />
   <title>Libro de Reclamaciones | MV Arquitectura, Diseño y Construcción</title>
   <link href="css/styles.css" rel="stylesheet" />
 </head>
 
 <body class="pagina-libro">
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
   <div aria-hidden="true" class="pantalla-carga">
     <img alt="" src="img/mv_logo_completo_blanco.png" />
     <span class="circulo-carga"></span>
@@ -27,10 +36,11 @@
       <ul>
         <li><a href="index.html">Inicio</a></li>
         <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="proyectos.html">Proyectos</a></li>
         <li><a href="nosotros.html">Nosotros</a></li>
         <li><a href="proceso.html">Proceso</a></li>
         <li><a href="cotizacion.html">Cotización</a></li>
-        <li><a href="index.html#contacto">Contacto</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
       </ul>
     </nav>
     <div class="busqueda-sitio" role="search">
@@ -48,7 +58,7 @@
         <option value="noche">☾ Noche</option>
       </select></div>
   </header>
-  <main>
+  <main id="contenido-principal">
     <section class="libro-hero">
       <div>
         <p class="etiqueta">Atención al consumidor</p>
@@ -274,6 +284,7 @@
         <nav aria-label="Navegación del pie de página">
           <a href="index.html">Inicio</a>
           <a href="servicios.html">Servicios</a>
+          <a href="proyectos.html">Proyectos</a>
           <a href="nosotros.html">Nosotros</a>
           <a href="proceso.html">Proceso</a>
           <a href="cotizacion.html">Cotización</a>
