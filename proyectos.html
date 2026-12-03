@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <script src="js/tema.js"></script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="#101010" name="theme-color" />
+    <meta content="Portafolio de proyectos de MV Arquitectura, Diseño y Construcción: vivienda residencial, diseño de interiores, acabados, carpintería y comparador visual."
+        name="description" />
+    <meta content="website" property="og:type" />
+    <meta content="es_PE" property="og:locale" />
+    <meta content="Proyectos y Portafolio - MV Arquitectura, Diseño y Construcción" property="og:title" />
+    <meta content="Explora fichas técnicas, galería ampliable y comparador interactivo de obra vs. entrega final."
+        property="og:description" />
+    <meta content="img/img_09.jpeg" property="og:image" />
+    <meta content="summary_large_image" name="twitter:card" />
+    <link href="img/favicon.svg" rel="icon" type="image/svg+xml" />
+    <title>Proyectos - MV Arquitectura, Diseño y Construcción</title>
+    <link href="css/styles.css" rel="stylesheet" />
+</head>
+
+<body class="pagina-proyectos">
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+    <div aria-hidden="true" class="pantalla-carga">
+        <img alt="" src="img/mv_logo_completo_blanco.png" />
+        <span class="circulo-carga"></span>
+        <p>Preparando espacios...</p>
+    </div>
+    <header>
+        <a aria-label="Ir al inicio" class="marca" href="index.html">
+            <img alt="MV Arquitectura, Diseño y Construcción" src="img/mv_logo_completo_blanco.png" />
+        </a>
+        <input aria-hidden="true" class="menu-toggle" id="menu-toggle" type="checkbox" />
+        <label aria-label="Abrir o cerrar menú" class="menu-hamburguesa" for="menu-toggle">☰</label>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="proceso.html">Proceso</a></li>
+                <li><a href="cotizacion.html">Cotización</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="busqueda-sitio" role="search">
+            <label class="sr-only" for="buscar-sitio">Buscar servicios, proyectos y herramientas</label>
+            <input aria-autocomplete="list" aria-controls="resultados-busqueda" aria-expanded="false" autocomplete="off"
+                id="buscar-sitio" placeholder="Buscar servicios o soluciones..." type="search" />
+            <span aria-hidden="true" class="busqueda-icono">⌕</span>
+            <div aria-label="Resultados de búsqueda" class="resultados-busqueda" hidden="" id="resultados-busqueda"
+                role="listbox"></div>
+        </div>
+        <div class="tema-selector"><label class="tema-etiqueta" for="tema-mv">Apariencia</label><select
+                aria-label="Elegir apariencia del sitio" id="tema-mv">
+                <option value="auto">◐ Automático</option>
+                <option value="dia">☀ Día</option>
+                <option value="noche">☾ Noche</option>
+            </select></div>
+    </header>
+    <main id="contenido-principal">
+        <section id="inicio">
+            <div class="inicio-texto">
+                <p class="etiqueta">Portafolio arquitectónico</p>
+                <h1>Proyectos diseñados para perdurar y disfrutarse</h1>
+                <p>
+                    Explora nuestra selección de intervenciones residenciales, comerciales, diseño de interiores y
+                    acabados de precisión. Cada ficha detalla el alcance, área, tiempo de ejecución y especialidades
+                    aplicadas.
+                </p>
+                <div class="acciones-hero">
+                    <a class="boton" href="#casos-portafolio">Explorar fichas</a>
+                    <a class="boton boton-contorno" href="#comparador-visual">Comparador interactivo</a>
+                </div>
+            </div>
+            <div class="galeria-css galeria-inicio">
+                <img alt="Vivienda contemporánea de líneas limpias" src="img/img_09.jpeg" />
+                <img alt="Fachada residencial nocturna con iluminación arquitectónica" decoding="async" loading="lazy"
+                    src="img/img_08.jpeg" />
+            </div>
+        </section>
+
+        <section aria-labelledby="titulo-comparador" class="seccion-comparador" id="comparador-visual">
+            <div class="cabecera-centrada">
+                <p class="etiqueta">Antes y después en obra</p>
+                <h2 id="titulo-comparador">Comparador Visual Interactivo</h2>
+                <p>Desliza el control horizontal (o usa las teclas de flecha) para apreciar la transformación desde el
+                    trabajo técnico en obra hasta el acabado final.</p>
+            </div>
+            <div aria-label="Elegir transformación a comparar" class="comparador-selector" role="group">
+                <button aria-pressed="true" class="filtro-servicio activo" data-escena="obra" type="button">Obra gruesa
+                    → Vivienda terminada</button>
+                <button aria-pressed="false" class="filtro-servicio" data-escena="acabados" type="button">Empastado base
+                    → Acabado decorativo</button>
+                <button aria-pressed="false" class="filtro-servicio" data-escena="interiores" type="button">Nivelación →
+                    Interiorismo completo</button>
+            </div>
+            <div class="comparador-mv" id="comparador-escenario">
+                <img alt="Resultado final terminado" class="comparador-img" id="comparador-img-despues"
+                    src="img/img_09.jpeg" />
+                <div class="comparador-capa-antes">
+                    <img alt="Etapa de obra gruesa" class="comparador-img" id="comparador-img-antes"
+                        src="img/albanileria_construccion_desde_cero.jpg" />
+                </div>
+                <span class="comparador-etiqueta comparador-etiqueta-antes" id="comparador-etq-antes">Obra gruesa</span>
+                <span class="comparador-etiqueta comparador-etiqueta-despues" id="comparador-etq-despues">Vivienda
+                    terminada</span>
+                <div aria-hidden="true" class="comparador-divisor">
+                    <div class="comparador-manija">↔</div>
+                </div>
+                <label class="sr-only" for="comparador-rango">Deslizar para comparar etapa de obra y resultado
+                    final</label>
+                <input aria-label="Posición del comparador visual" class="comparador-rango" id="comparador-rango"
+                    max="95" min="5" type="range" value="50" />
+            </div>
+            <div class="comparador-pie">
+                <p id="comparador-descripcion">Evolución desde la ejecución estructural y levantamiento de muros hasta la
+                    entrega de fachada e iluminación arquitectónica.</p>
+                <strong id="comparador-porcentaje">División visual: 50%</strong>
+            </div>
+        </section>
+
+        <section aria-labelledby="titulo-casos" class="seccion-casos" id="casos-portafolio">
+            <div class="cabecera-centrada">
+                <p class="etiqueta">Fichas técnicas</p>
+                <h2 id="titulo-casos">Casos de Proyecto y Referencias</h2>
+                <p>Filtra por categoría, amplía las fotografías o cotiza un proyecto con características similares.</p>
+            </div>
+            <div aria-label="Filtrar proyectos por categoría" class="filtros-servicios filtros-proyectos" role="group">
+                <button aria-pressed="true" class="filtro-servicio activo" data-filtro-proyecto="todos"
+                    type="button">Todos</button>
+                <button aria-pressed="false" class="filtro-servicio" data-filtro-proyecto="residencial"
+                    type="button">Vivienda Residencial</button>
+                <button aria-pressed="false" class="filtro-servicio" data-filtro-proyecto="interiores"
+                    type="button">Diseño de Interiores</button>
+                <button aria-pressed="false" class="filtro-servicio" data-filtro-proyecto="acabados"
+                    type="button">Acabados y Carpintería</button>
+                <button aria-pressed="false" class="filtro-servicio" data-filtro-proyecto="comercial"
+                    type="button">Comercial / Instalaciones</button>
+            </div>
+            <p aria-live="polite" class="contador-servicios" id="contador-proyectos">6 proyectos mostrados</p>
+
+            <div class="grid-proyectos">
+                <article class="ficha-proyecto" data-categoria="residencial" data-servicio="Albañilería y Obra Civil">
+                    <div class="galeria-css galeria-tarjeta">
+                        <img alt="Residencia moderna de dos niveles con iluminación exterior" decoding="async"
+                            loading="lazy" src="img/img_09.jpeg" />
+                        <img alt="Fachada principal con detalles en madera y vidrio" decoding="async" loading="lazy"
+                            src="img/img_12.jpeg" />
+                        <img alt="Proceso de cimentación y albañilería" decoding="async" loading="lazy"
+                            src="img/albanileria_construccion_desde_cero.jpg" />
+                    </div>
+                    <div class="ficha-proyecto-cuerpo">
+                        <p class="categoria-servicio">Vivienda Residencial</p>
+                        <h3>Casa Familiar Contemporánea</h3>
+                        <p>Construcción integral con estructura de concreto, fachada minimalista, barandas de vidrio
+                            templado e iluminación LED arquitectónica.</p>
+                        <dl class="ficha-datos">
+                            <div><dt>Ubicación</dt><dd>La Molina</dd></div>
+                            <div><dt>Área</dt><dd>185 m²</dd></div>
+                            <div><dt>Plazo</dt><dd>14 semanas</dd></div>
+                            <div><dt>Acabado</dt><dd>Premium</dd></div>
+                        </dl>
+                        <div class="asistente-tags">
+                            <span class="tag-servicio">Obra Civil</span>
+                            <span class="tag-servicio">Vidriería</span>
+                            <span class="tag-servicio">Iluminación</span>
+                        </div>
+                        <div class="ficha-acciones">
+                            <button class="ver-detalle-proyecto" type="button">Ver fotos</button>
+                            <a href="cotizacion.html?servicios=Alba%C3%B1iler%C3%ADa%20y%20Obra%20Civil,Vidrier%C3%ADa%20y%20Ventaner%C3%ADa,Electricidad%20e%20Iluminaci%C3%B3n&amp;area=185&amp;inmueble=vivienda&amp;acabado=premium#formulario-cotizacion">Cotizar similar →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="ficha-proyecto" data-categoria="interiores" data-servicio="Diseño de Interiores">
+                    <div class="galeria-css galeria-tarjeta">
+                        <img alt="Muro multimedia con listones de madera y mármol retroiluminado" decoding="async"
+                            loading="lazy" src="img/img_01.jpeg" />
+                        <img alt="Centro de entretenimiento con iluminación LED cálida" decoding="async" loading="lazy"
+                            src="img/img_02.jpeg" />
+                        <img alt="Dormitorio funcional con mobiliario a medida" decoding="async" loading="lazy"
+                            src="img/interiores_ambientes_comodos_y_funcionales.jpg" />
+                    </div>
+                    <div class="ficha-proyecto-cuerpo">
+                        <p class="categoria-servicio">Diseño de Interiores</p>
+                        <h3>Remodelación de Departamento Moderno</h3>
+                        <p>Redistribución de sala-comedor y dormitorio principal con muro decorativo acanalado, mobiliario
+                            flotante e iluminación indirecta LED.</p>
+                        <dl class="ficha-datos">
+                            <div><dt>Ubicación</dt><dd>Santiago de Surco</dd></div>
+                            <div><dt>Área</dt><dd>92 m²</dd></div>
+                            <div><dt>Plazo</dt><dd>5 semanas</dd></div>
+                            <div><dt>Acabado</dt><dd>Intermedio</dd></div>
+                        </dl>
+                        <div class="asistente-tags">
+                            <span class="tag-servicio">Interiores</span>
+                            <span class="tag-servicio">Mobiliario</span>
+                            <span class="tag-servicio">LED</span>
+                        </div>
+                        <div class="ficha-acciones">
+                            <button class="ver-detalle-proyecto" type="button">Ver fotos</button>
+                            <a href="cotizacion.html?servicios=Dise%C3%B1o%20de%20Interiores,Mobiliario%20personalizado,Electricidad%20e%20Iluminaci%C3%B3n&amp;area=92&amp;inmueble=departamento&amp;acabado=intermedio#formulario-cotizacion">Cotizar similar →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="ficha-proyecto" data-categoria="acabados" data-servicio="Carpintería">
+                    <div class="galeria-css galeria-tarjeta">
+                        <img alt="Instalación de muebles altos y bajos de cocina en madera" decoding="async"
+                            loading="lazy" src="img/carpinteria_muebles_de_cocina.jpg" />
+                        <img alt="Fabricación de clósets empotrados a medida" decoding="async" loading="lazy"
+                            src="img/carpinteria_closets.jpg" />
+                        <img alt="Colocación de porcelanatos en pisos" decoding="async" loading="lazy"
+                            src="img/albanileria_colocacion_de_ceramicos_y_porcelanatos.jpg" />
+                    </div>
+                    <div class="ficha-proyecto-cuerpo">
+                        <p class="categoria-servicio">Acabados y Carpintería</p>
+                        <h3>Cocina Integral y Clósets a Medida</h3>
+                        <p>Fabricación e instalación de muebles altos y bajos con herrajes de cierre suave, tablero
+                            revestido y renovación integral de pisos y enchapes.</p>
+                        <dl class="ficha-datos">
+                            <div><dt>Ubicación</dt><dd>San Borja</dd></div>
+                            <div><dt>Área</dt><dd>34 m²</dd></div>
+                            <div><dt>Plazo</dt><dd>3 semanas</dd></div>
+                            <div><dt>Acabado</dt><dd>Premium</dd></div>
+                        </dl>
+                        <div class="asistente-tags">
+                            <span class="tag-servicio">Carpintería</span>
+                            <span class="tag-servicio">Porcelanato</span>
+                        </div>
+                        <div class="ficha-acciones">
+                            <button class="ver-detalle-proyecto" type="button">Ver fotos</button>
+                            <a href="cotizacion.html?servicios=Carpinter%C3%ADa,Alba%C3%B1iler%C3%ADa%20y%20Obra%20Civil&amp;area=34&amp;inmueble=departamento&amp;acabado=premium#formulario-cotizacion">Cotizar similar →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="ficha-proyecto" data-categoria="acabados" data-servicio="Pintura y Acabados">
+                    <div class="galeria-css galeria-tarjeta">
+                        <img alt="Muro principal con acabado decorativo en sala contemporánea" decoding="async"
+                            loading="lazy" src="img/pintura_acabados_decorativos.jpg" />
+                        <img alt="Preparación y empastado fino de paredes" decoding="async" loading="lazy"
+                            src="img/pintura_empastado.jpg" />
+                        <img alt="Pintura interior lavable en vivienda" decoding="async" loading="lazy"
+                            src="img/pintura_pintura_interior.jpg" />
+                    </div>
+                    <div class="ficha-proyecto-cuerpo">
+                        <p class="categoria-servicio">Acabados y Carpintería</p>
+                        <h3>Renovación Estética y Microcemento</h3>
+                        <p>Tratamiento preventivo de humedad, empastado fino completo, muro focal con textura mineral
+                            decorativa y pintura interior lavable.</p>
+                        <dl class="ficha-datos">
+                            <div><dt>Ubicación</dt><dd>Miraflores</dd></div>
+                            <div><dt>Área</dt><dd>78 m²</dd></div>
+                            <div><dt>Plazo</dt><dd>2 semanas</dd></div>
+                            <div><dt>Acabado</dt><dd>Intermedio</dd></div>
+                        </dl>
+                        <div class="asistente-tags">
+                            <span class="tag-servicio">Pintura</span>
+                            <span class="tag-servicio">Acabados</span>
+                            <span class="tag-servicio">Humedad</span>
+                        </div>
+                        <div class="ficha-acciones">
+                            <button class="ver-detalle-proyecto" type="button">Ver fotos</button>
+                            <a href="cotizacion.html?servicios=Pintura%20y%20Acabados&amp;area=78&amp;inmueble=departamento&amp;acabado=intermedio#formulario-cotizacion">Cotizar similar →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="ficha-proyecto" data-categoria="residencial" data-servicio="Vidriería y Ventanería">
+                    <div class="galeria-css galeria-tarjeta">
+                        <img alt="Fachada arquitectónica con puerta de madera de doble altura" decoding="async"
+                            loading="lazy" src="img/img_10.jpeg" />
+                        <img alt="Vivienda nocturna de concreto expuesto y vidrio" decoding="async" loading="lazy"
+                            src="img/img_08.jpeg" />
+                        <img alt="Barandas de vidrio templado y ventanería de aluminio" decoding="async" loading="lazy"
+                            src="img/vidrieria_barandas.jpg" />
+                    </div>
+                    <div class="ficha-proyecto-cuerpo">
+                        <p class="categoria-servicio">Vivienda Residencial</p>
+                        <h3>Fachada Arquitectónica y Ventanería</h3>
+                        <p>Remodelación exterior con ingreso en madera tratada, ventanas de aluminio acústicas,
+                            impermeabilización de fachada y luminarias exteriores.</p>
+                        <dl class="ficha-datos">
+                            <div><dt>Ubicación</dt><dd>San Juan de Lurigancho</dd></div>
+                            <div><dt>Área</dt><dd>110 m²</dd></div>
+                            <div><dt>Plazo</dt><dd>6 semanas</dd></div>
+                            <div><dt>Acabado</dt><dd>Premium</dd></div>
+                        </dl>
+                        <div class="asistente-tags">
+                            <span class="tag-servicio">Vidriería</span>
+                            <span class="tag-servicio">Fachada</span>
+                            <span class="tag-servicio">Carpintería</span>
+                        </div>
+                        <div class="ficha-acciones">
+                            <button class="ver-detalle-proyecto" type="button">Ver fotos</button>
+                            <a href="cotizacion.html?servicios=Vidrier%C3%ADa%20y%20Ventaner%C3%ADa,Pintura%20y%20Acabados,Carpinter%C3%ADa&amp;area=110&amp;inmueble=vivienda&amp;acabado=premium#formulario-cotizacion">Cotizar similar →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="ficha-proyecto" data-categoria="comercial" data-servicio="Electricidad e Iluminación">
+                    <div class="galeria-css galeria-tarjeta">
+                        <img alt="Oficina moderna con distribución de espacios e iluminación" decoding="async"
+                            loading="lazy" src="img/interiores_distribucion_de_espacios.jpg" />
+                        <img alt="Armado de tablero eléctrico general y protecciones" decoding="async" loading="lazy"
+                            src="img/electricidad_tableros_generales.jpg" />
+                        <img alt="Mamparas de vidrio para división de ambientes" decoding="async" loading="lazy"
+                            src="img/vidrieria_mamparas.jpg" />
+                    </div>
+                    <div class="ficha-proyecto-cuerpo">
+                        <p class="categoria-servicio">Comercial / Instalaciones</p>
+                        <h3>Adecuación de Oficina y Tablero Eléctrico</h3>
+                        <p>Implementación comercial con renovación de cableado, tablero termomagnético certificado,
+                            mamparas de vidrio templado y luminarias LED eficientes.</p>
+                        <dl class="ficha-datos">
+                            <div><dt>Ubicación</dt><dd>Jesús María</dd></div>
+                            <div><dt>Área</dt><dd>65 m²</dd></div>
+                            <div><dt>Plazo</dt><dd>3 semanas</dd></div>
+                            <div><dt>Acabado</dt><dd>Estándar</dd></div>
+                        </dl>
+                        <div class="asistente-tags">
+                            <span class="tag-servicio">Electricidad</span>
+                            <span class="tag-servicio">Mamparas</span>
+                            <span class="tag-servicio">Obras menores</span>
+                        </div>
+                        <div class="ficha-acciones">
+                            <button class="ver-detalle-proyecto" type="button">Ver fotos</button>
+                            <a href="cotizacion.html?servicios=Electricidad%20e%20Iluminaci%C3%B3n,Vidrier%C3%ADa%20y%20Ventaner%C3%ADa,Obras%20menores&amp;area=65&amp;inmueble=local&amp;acabado=estandar#formulario-cotizacion">Cotizar similar →</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="cotizacion">
+            <div class="galeria-css galeria-cotizacion">
+                <img alt="Vivienda moderna diseñada por MV" decoding="async" loading="lazy" src="img/img_07.jpeg" />
+                <img alt="Arquitectura residencial contemporánea" decoding="async" loading="lazy"
+                    src="img/img_12.jpeg" />
+            </div>
+            <div class="cotizacion-texto">
+                <p class="etiqueta">Tu proyecto siguiente</p>
+                <h2>¿Quieres cotizar una remodelación o diseño a medida?</h2>
+                <div class="acciones-hero" style="justify-content: center;">
+                    <a class="boton boton-verde" href="cotizacion.html">Calcular presupuesto online</a>
+                    <a class="boton boton-contorno" href="contacto.html#agendar-visita">Agendar visita técnica</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="pie-contenido">
+            <a aria-label="Volver al inicio" class="pie-logo" href="index.html">
+                <img alt="MV Arquitectura, Diseño y Construcción" decoding="async" loading="lazy"
+                    src="img/mv_logo_completo_blanco.png" />
+            </a>
+            <div class="pie-enlaces">
+                <h2>Arquitectura · Diseño · Construcción</h2>
+                <nav aria-label="Navegación del pie de página">
+                    <a href="index.html">Inicio</a>
+                    <a href="servicios.html">Servicios</a>
+                    <a href="proyectos.html">Proyectos</a>
+                    <a href="nosotros.html">Nosotros</a>
+                    <a href="proceso.html">Proceso</a>
+                    <a href="cotizacion.html">Cotización</a>
+                    <a href="contacto.html">Contacto</a>
+                </nav>
+                <a class="pie-libro-enlace" href="reclamaciones.html"><svg class="pie-libro-icono" viewBox="0 0 24 24"
+                        aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M12 6c-2.5-1.5-5.5-2-9-1.5v14c3.5-.5 6.5 0 9 1.5 2.5-1.5 5.5-2 9-1.5v-14C17.5 4 14.5 4.5 12 6Z" />
+                        <path d="M12 6v14" />
+                    </svg><span>Libro de Reclamaciones</span></a>
+                <p>Redes sociales</p>
+                <div class="redes">
+                    <a aria-label="Facebook" class="facebook" href="https://www.facebook.com/share/19VjqDyzb1/"
+                        rel="noopener noreferrer" target="_blank">
+                        <img alt="" src="img/icon-facebook.svg" />
+                    </a>
+                    <a aria-label="WhatsApp" class="whatsapp" href="https://wa.me/51970534919" rel="noopener noreferrer"
+                        target="_blank">
+                        <img alt="" src="img/icon-whatsapp.svg" />
+                    </a>
+                    <a aria-label="Instagram" class="instagram"
+                        href="https://www.instagram.com/charlymarcelovasquez?avpt=YnpnYmRiOHNqM2hw"
+                        rel="noopener noreferrer" target="_blank">
+                        <img alt="" src="img/icon-instagram.svg" />
+                    </a>
+                </div>
+            </div>
+            <p class="lema">Diseñando espacios,<br />construyendo futuros.</p>
+        </div>
+        <p class="derechos">© 2026 MV Arquitectura, Diseño y Construcción. Todos los derechos reservados.</p>
+    </footer>
+    <a class="libro-acceso" href="reclamaciones.html" aria-label="Libro de Reclamaciones"><span
+            aria-hidden="true">▤</span><span>Libro de Reclamaciones</span></a>
+    <a aria-label="Contactar por WhatsApp" class="whatsapp-flotante" href="https://wa.me/51970534919"
+        rel="noopener noreferrer" target="_blank">
+        <img alt="" src="img/icon-whatsapp.svg" />
+    </a>
+    <script defer="" src="js/script.js"></script>
+    <script defer="" src="js/experiencia.js"></script>
+</body>
+
+</html>

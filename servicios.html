@@ -6,14 +6,24 @@
     <script src="js/tema.js"></script>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="#101010" name="theme-color" />
     <meta
         content="Servicios de remodelación: albañilería, acabados, carpintería, electricidad, vidriería, interiores, mobiliario, obras menores y mantenimiento."
         name="description" />
+    <meta content="website" property="og:type" />
+    <meta content="es_PE" property="og:locale" />
+    <meta content="Servicios - MV Arquitectura, Diseño y Construcción" property="og:title" />
+    <meta content="Explora nuestras 9 especialidades de construcción, diseño interior, acabados y mantenimiento en Lima."
+        property="og:description" />
+    <meta content="img/interiores_distribucion_de_espacios.jpg" property="og:image" />
+    <meta content="summary_large_image" name="twitter:card" />
+    <link href="img/favicon.svg" rel="icon" type="image/svg+xml" />
     <title>Servicios - MV Arquitectura, Diseño y Construcción</title>
     <link href="css/styles.css" rel="stylesheet" />
 </head>
 
 <body class="pagina-servicios">
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
     <div aria-hidden="true" class="pantalla-carga">
         <img alt="" src="img/mv_logo_completo_blanco.png" />
         <span class="circulo-carga"></span>
@@ -29,10 +39,11 @@
             <ul>
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
                 <li><a href="nosotros.html">Nosotros</a></li>
                 <li><a href="proceso.html">Proceso</a></li>
                 <li><a href="cotizacion.html">Cotización</a></li>
-                <li><a href="index.html#contacto">Contacto</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
             </ul>
         </nav>
         <div class="busqueda-sitio" role="search">
@@ -50,7 +61,7 @@
                 <option value="noche">☾ Noche</option>
             </select></div>
     </header>
-    <main>
+    <main id="contenido-principal">
         <section id="inicio">
             <div class="inicio-texto">
                 <p class="etiqueta">Soluciones integrales</p>
@@ -61,12 +72,16 @@
                     clara.
                 </p>
                 <p><strong>Soluciones para obra civil, instalaciones, acabados y mantenimiento.</strong></p>
-                <a class="boton" href="cotizacion.html">Cotizar un servicio</a>
+                <div class="acciones-hero">
+                    <a class="boton" href="cotizacion.html">Cotizar un servicio</a>
+                    <a class="boton boton-contorno" href="index.html#asistente-proyecto">¿Qué servicios combinar?</a>
+                </div>
             </div>
             <div class="galeria-css galeria-inicio">
                 <img alt="Diseño y remodelación integral de espacios"
                     src="img/interiores_distribucion_de_espacios.jpg" />
-                <img alt="Ejecución de obra civil y construcción" src="img/albanileria_construccion_desde_cero.jpg" />
+                <img alt="Ejecución de obra civil y construcción" decoding="async" loading="lazy"
+                    src="img/albanileria_construccion_desde_cero.jpg" />
             </div>
         </section>
         <section id="servicios">
@@ -106,11 +121,11 @@
                 <article class="tarjeta servicio-card" data-grupo="obra" data-servicio="Albañilería y Obra Civil"
                     id="servicio-albanileria">
                     <div class="galeria-css galeria-tarjeta">
-                        <img alt="Levantamiento de muros y construcción"
+                        <img alt="Levantamiento de muros y construcción" decoding="async" loading="lazy"
                             src="img/albanileria_levantamiento_de_muros.jpg" />
-                        <img alt="Colocación de cerámicos y porcelanatos"
+                        <img alt="Colocación de cerámicos y porcelanatos" decoding="async" loading="lazy"
                             src="img/albanileria_colocacion_de_ceramicos_y_porcelanatos.jpg" />
-                        <img alt="Detalle de albañilería y obra civil" loading="lazy"
+                        <img alt="Detalle de albañilería y obra civil" decoding="async" loading="lazy"
                             src="img/albanileria_demoliciones.jpg" />
                     </div>
                     <p class="categoria-servicio">Obras</p>
@@ -125,10 +140,11 @@
                 <article class="tarjeta servicio-card" data-grupo="acabados" data-servicio="Pintura y Acabados"
                     id="servicio-pintura">
                     <div class="galeria-css galeria-tarjeta">
-                        <img alt="Empastado y preparación de muros" src="img/pintura_empastado.jpg" />
-                        <img alt="Impermeabilización de techos y fachadas"
+                        <img alt="Empastado y preparación de muros" decoding="async" loading="lazy"
+                            src="img/pintura_empastado.jpg" />
+                        <img alt="Impermeabilización de techos y fachadas" decoding="async" loading="lazy"
                             src="img/pintura_impermeabilizacion_de_techos.jpg" />
-                        <img alt="Detalle de pintura y acabados" loading="lazy"
+                        <img alt="Detalle de pintura y acabados" decoding="async" loading="lazy"
                             src="img/pintura_pintura_interior.jpg" />
                     </div>
                     <p class="categoria-servicio">Acabados</p>
@@ -143,10 +159,12 @@
                 <article class="tarjeta servicio-card" data-grupo="diseno" data-servicio="Carpintería"
                     id="servicio-carpinteria">
                     <div class="galeria-css galeria-tarjeta">
-                        <img alt="Fabricación e instalación de clósets a medida" src="img/carpinteria_closets.jpg" />
-                        <img alt="Instalación de pisos de madera y laminados"
+                        <img alt="Fabricación e instalación de clósets a medida" decoding="async" loading="lazy"
+                            src="img/carpinteria_closets.jpg" />
+                        <img alt="Instalación de pisos de madera y laminados" decoding="async" loading="lazy"
                             src="img/carpinteria_pisos_de_madera.jpg" />
-                        <img alt="Detalle de carpintería" loading="lazy" src="img/carpinteria_muebles_de_cocina.jpg" />
+                        <img alt="Detalle de carpintería" decoding="async" loading="lazy"
+                            src="img/carpinteria_muebles_de_cocina.jpg" />
                     </div>
                     <p class="categoria-servicio">Diseño y mobiliario</p>
                     <h3>Carpintería</h3>
@@ -159,11 +177,11 @@
                 <article class="tarjeta servicio-card" data-grupo="instalaciones"
                     data-servicio="Electricidad e Iluminación" id="servicio-electricidad">
                     <div class="galeria-css galeria-tarjeta">
-                        <img alt="Armado y mantenimiento de tableros generales"
+                        <img alt="Armado y mantenimiento de tableros generales" decoding="async" loading="lazy"
                             src="img/electricidad_tableros_generales.jpg" />
-                        <img alt="Cambio y renovación de cableado eléctrico"
+                        <img alt="Cambio y renovación de cableado eléctrico" decoding="async" loading="lazy"
                             src="img/electricidad_cambio_de_cableado.jpg" />
-                        <img alt="Detalle de electricidad e iluminación" loading="lazy"
+                        <img alt="Detalle de electricidad e iluminación" decoding="async" loading="lazy"
                             src="img/electricidad_luminarias_led.jpg" />
                     </div>
                     <p class="categoria-servicio">Instalaciones</p>
@@ -178,10 +196,12 @@
                 <article class="tarjeta servicio-card" data-grupo="acabados" data-servicio="Vidriería y Ventanería"
                     id="servicio-vidrieria">
                     <div class="galeria-css galeria-tarjeta">
-                        <img alt="Instalación de ventanas de aluminio y PVC"
+                        <img alt="Instalación de ventanas de aluminio y PVC" decoding="async" loading="lazy"
                             src="img/vidrieria_ventanas_de_aluminio.jpg" />
-                        <img alt="Barandas de vidrio templado y acero" src="img/vidrieria_barandas.jpg" />
-                        <img alt="Detalle de vidriería y ventanería" loading="lazy" src="img/vidrieria_mamparas.jpg" />
+                        <img alt="Barandas de vidrio templado y acero" decoding="async" loading="lazy"
+                            src="img/vidrieria_barandas.jpg" />
+                        <img alt="Detalle de vidriería y ventanería" decoding="async" loading="lazy"
+                            src="img/vidrieria_mamparas.jpg" />
                     </div>
                     <p class="categoria-servicio">Acabados</p>
                     <h3>Vidriería y Ventanería</h3>
@@ -195,10 +215,12 @@
                 <article class="tarjeta servicio-card" data-grupo="diseno" data-servicio="Diseño de Interiores"
                     id="servicio-interiores">
                     <div class="galeria-css galeria-tarjeta">
-                        <img alt="Selección de materiales y acabados interiores"
+                        <img alt="Selección de materiales y acabados interiores" decoding="async" loading="lazy"
                             src="img/interiores_eleccion_de_acabados.jpg" />
-                        <img alt="Diseño de iluminación arquitectónica interior" src="img/interiores_iluminacion.jpg" />
-                        <img alt="Detalle de diseño de interiores" loading="lazy" src="img/interiores_mobiliario.jpg" />
+                        <img alt="Diseño de iluminación arquitectónica interior" decoding="async" loading="lazy"
+                            src="img/interiores_iluminacion.jpg" />
+                        <img alt="Detalle de diseño de interiores" decoding="async" loading="lazy"
+                            src="img/interiores_mobiliario.jpg" />
                     </div>
                     <p class="categoria-servicio">Diseño y mobiliario</p>
                     <h3>Diseño de Interiores</h3>
@@ -212,11 +234,11 @@
                 <article class="tarjeta servicio-card" data-grupo="diseno" data-servicio="Mobiliario personalizado"
                     id="servicio-mobiliario">
                     <div class="galeria-css galeria-tarjeta">
-                        <img alt="Mobiliario personalizado: ejemplo de intervención" loading="lazy"
+                        <img alt="Mobiliario personalizado: ejemplo de intervención" decoding="async" loading="lazy"
                             src="img/carpinteria_muebles_de_cocina.jpg" />
-                        <img alt="Mobiliario personalizado: materiales y acabados" loading="lazy"
+                        <img alt="Mobiliario personalizado: materiales y acabados" decoding="async" loading="lazy"
                             src="img/interiores_mobiliario.jpg" />
-                        <img alt="Mobiliario personalizado: detalles del servicio" loading="lazy"
+                        <img alt="Mobiliario personalizado: detalles del servicio" decoding="async" loading="lazy"
                             src="img/carpinteria_closets.jpg" />
                     </div>
                     <p class="categoria-servicio">Diseño y mobiliario</p>
@@ -230,11 +252,11 @@
                 <article class="tarjeta servicio-card" data-grupo="obra" data-servicio="Obras menores"
                     id="servicio-obras-menores">
                     <div class="galeria-css galeria-tarjeta">
-                        <img alt="Obras menores: ejemplo de intervención" loading="lazy"
+                        <img alt="Obras menores: ejemplo de intervención" decoding="async" loading="lazy"
                             src="img/albanileria_tarrajeo.jpg" />
-                        <img alt="Obras menores: materiales y acabados" loading="lazy"
+                        <img alt="Obras menores: materiales y acabados" decoding="async" loading="lazy"
                             src="img/albanileria_nivelacion_de_pisos.jpg" />
-                        <img alt="Obras menores: detalles del servicio" loading="lazy"
+                        <img alt="Obras menores: detalles del servicio" decoding="async" loading="lazy"
                             src="img/albanileria_demoliciones.jpg" />
                     </div>
                     <p class="categoria-servicio">Obras</p>
@@ -248,11 +270,11 @@
                 <article class="tarjeta servicio-card" data-grupo="cuidado" data-servicio="Mantenimiento"
                     id="servicio-mantenimiento">
                     <div class="galeria-css galeria-tarjeta">
-                        <img alt="Mantenimiento: ejemplo de intervención" loading="lazy"
+                        <img alt="Mantenimiento: ejemplo de intervención" decoding="async" loading="lazy"
                             src="img/pintura_impermeabilizacion_de_techos.jpg" />
-                        <img alt="Mantenimiento: materiales y acabados" loading="lazy"
+                        <img alt="Mantenimiento: materiales y acabados" decoding="async" loading="lazy"
                             src="img/electricidad_sistemas_de_proteccion.jpg" />
-                        <img alt="Mantenimiento: detalles del servicio" loading="lazy"
+                        <img alt="Mantenimiento: detalles del servicio" decoding="async" loading="lazy"
                             src="img/pintura_impermeabilizacion_de_fachadas.jpg" />
                     </div>
                     <p class="categoria-servicio">Mantenimiento</p>
@@ -264,8 +286,9 @@
                 </article>
             </div>
             <p class="mas-servicios">
-                <strong>¿No encuentra lo que necesita?</strong> Envíe los detalles del espacio para evaluar el alcance
-                del trabajo. <a href="cotizacion.html#formulario-cotizacion">Consultar un trabajo específico →</a>
+                <strong>¿No sabes qué especialidades combinar?</strong> Prueba nuestro
+                <a href="index.html#asistente-proyecto">asistente guiado de 4 pasos →</a> o consulta directamente
+                <a href="cotizacion.html#formulario-cotizacion">un trabajo específico →</a>
             </p>
         </section>
         <section id="beneficios">
@@ -284,14 +307,16 @@
                 </ul>
             </div>
             <div class="galeria-css galeria-beneficios">
-                <img alt="Proceso de tarrajeo y nivelación en obra" src="img/albanileria_tarrajeo.jpg" />
-                <img alt="Instalación de puertas y acabados de carpintería" src="img/carpinteria_puertas.jpg" />
+                <img alt="Proceso de tarrajeo y nivelación en obra" decoding="async" loading="lazy"
+                    src="img/albanileria_tarrajeo.jpg" />
+                <img alt="Instalación de puertas y acabados de carpintería" decoding="async" loading="lazy"
+                    src="img/carpinteria_puertas.jpg" />
             </div>
         </section>
         <section id="cotizacion">
             <div class="galeria-css galeria-cotizacion">
-                <img alt="Proyecto residencial ejecutado por MV" src="img/img_07.jpeg" />
-                <img alt="Diseño y construcción moderna" src="img/img_12.jpeg" />
+                <img alt="Proyecto residencial ejecutado por MV" decoding="async" loading="lazy" src="img/img_07.jpeg" />
+                <img alt="Diseño y construcción moderna" decoding="async" loading="lazy" src="img/img_12.jpeg" />
             </div>
             <div class="cotizacion-texto">
                 <p class="etiqueta">Presupuesto a medida</p>
@@ -303,17 +328,19 @@
     <footer>
         <div class="pie-contenido">
             <a aria-label="Volver al inicio" class="pie-logo" href="index.html">
-                <img alt="MV Arquitectura, Diseño y Construcción" src="img/mv_logo_completo_blanco.png" />
+                <img alt="MV Arquitectura, Diseño y Construcción" decoding="async" loading="lazy"
+                    src="img/mv_logo_completo_blanco.png" />
             </a>
             <div class="pie-enlaces">
                 <h2>Arquitectura · Diseño · Construcción</h2>
                 <nav aria-label="Navegación del pie de página">
                     <a href="index.html">Inicio</a>
                     <a href="servicios.html">Servicios</a>
+                    <a href="proyectos.html">Proyectos</a>
                     <a href="nosotros.html">Nosotros</a>
                     <a href="proceso.html">Proceso</a>
                     <a href="cotizacion.html">Cotización</a>
-                    <a href="index.html#contacto">Contacto</a>
+                    <a href="contacto.html">Contacto</a>
                 </nav>
                 <a class="pie-libro-enlace" href="reclamaciones.html"><svg class="pie-libro-icono" viewBox="0 0 24 24"
                         aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8"
